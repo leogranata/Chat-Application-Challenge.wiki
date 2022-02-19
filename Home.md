@@ -3,7 +3,7 @@ The app supports multiple chat rooms and multiple users
 The Chat Rooms and User should exist on the DB as a pre-requisite
 
 Setup:
-RabbitMQ and **ErLang **must be installed
+RabbitMQ and ErLang must be installed
 
 * https://www.rabbitmq.com/install-windows.html#installer
 * https://erlang.org/download/otp_win64_24.2.1.exe
