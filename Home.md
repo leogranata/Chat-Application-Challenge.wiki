@@ -18,4 +18,23 @@ There is a Connection String on the web app's web.config called ChatDataEntities
 
 The following script can be used to generate the Tables and test room and user information prior to execution
 [https://github.com/leogranata/Chat-Application-Challenge/blob/master/SQLServerSetupScript.sql](https://github.com/leogranata/Chat-Application-Challenge/blob/master/SQLServerSetupScript.sql)
+
+Upon Execution, the first screen will ask for login
+![image](https://user-images.githubusercontent.com/1878577/154783601-364bbbb4-cdc1-4e3f-9d35-ccbb65a1ae63.png)
+
+After login, the initial screen will show the available channels and will show the current User on the top left corner
+![image](https://user-images.githubusercontent.com/1878577/154783636-94eb5b5a-b017-46db-8d06-2fd21155adff.png)
+
+After selecting a channel, it will display a list of users connected to that channel for information purposes and also the input box to send messages is going to be enabled.
+
+![image](https://user-images.githubusercontent.com/1878577/154783697-c14a3fa7-94a0-4b4f-aa9e-995dfeb22564.png)
+
+To test it you have to type on the input box and press "send" or ENTER
+
+All other users will see the message.
+
+The messages are kept and displayed always (last 50)
+
+
+
 ****
