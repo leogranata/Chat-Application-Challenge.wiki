@@ -37,6 +37,8 @@ All other users will see the message.
 
 The messages are kept and displayed always (last 50)
 
+Your current channel can be switched to another one at any time.
+
 
 
 ****
