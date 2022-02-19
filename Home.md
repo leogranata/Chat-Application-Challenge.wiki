@@ -47,4 +47,6 @@ E.g: /stock=AMZN.US<br>
 should return from the Bot:<br>
 Stock Bot: AMZN.US quote is $3052.03 per share<br><br>
 
+Thanks for reading
+
 ****
